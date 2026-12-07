@@ -5,7 +5,7 @@
 
 # Solution code
 
-## project 1
+## project 1 js solution (colorChanger)
 
 ```javascript
 console.log("hitesh")
@@ -36,7 +36,7 @@ buttons.forEach(function (button) {
 
 ```
 
-## project 2 solution
+## project 2 js solution (BMI Calculator)
 
 ```javascript
 const form = document.querySelector('form');
@@ -64,7 +64,7 @@ form.addEventListener('submit', function (e) {
 
 ```
 
-## project 3 solution code
+## project 3 js solution (DigitalClock)
 
 ```javascript
 const clock = document.getElementById('clock');
@@ -79,7 +79,7 @@ setInterval(function () {
 
 ```
 
-## project 4 solution
+## project 4 js solution (Guess the number)
 
 
 ```javascript
